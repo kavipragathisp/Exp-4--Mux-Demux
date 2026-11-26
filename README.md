@@ -34,6 +34,10 @@ module demux1to2 (
     assign Y1 = S & D;
 endmodule
 
+Output
+
+<img width="1887" height="972" alt="exp4" src="https://github.com/user-attachments/assets/735ac052-6caf-4b95-adb1-37d23887b1a7" />
+
 
 ```
 ## **Testbench Program
