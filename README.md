@@ -123,9 +123,7 @@ Other option
 dve -full64 &
 A DVE environment will open.
 DVE Waveform Verification
-<img width="1887" height="972" alt="exp4" src="https://github.com/user-attachments/assets/f93405f3-f7e8-40ae-a107-f2010445869d" />
 
-<img width="1887" height="972" alt="exp4" src="https://github.com/user-attachments/assets/4e578b53-18cb-4707-b0ff-25f3c49a17d0" />
 
 In DVE:
 •	Open the testbench hierarchy.
